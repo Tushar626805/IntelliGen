@@ -1,4 +1,4 @@
-# Collage Exam System (IntelliGen) 🧠🎓
+# College Exam System (IntelliGen) 🧠🎓
 **Next-Generation Multi-Tenant University & Exam Management System**
 
 IntelliGen is a high-performance, role-based educational platform powered by **Spring Boot** and **AI/ML (Llama 3)**. It provides strict multi-tenant data isolation, hierarchical staff approval workflows, and an AI-driven exam generation pipeline that instantly creates assessments from uploaded PDF notes.
